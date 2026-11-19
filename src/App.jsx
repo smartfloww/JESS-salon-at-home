@@ -89,7 +89,7 @@ const priceTables = {
     ['Extra Long', '₱3,500', '4 hrs'],
     ['Super Long', '₱4,000', '4 hrs'],
   ],
-  'Fashion Color': [
+  'Fashion Hair Color w/Treatment': [
     ['Roots Regrowth', '₱4,999', '5 hrs'],
     ['Short', '₱5,500', '5 hrs'],
     ['Medium', '₱6,000', '6 hrs'],
@@ -97,67 +97,53 @@ const priceTables = {
     ['Extra Long', '₱7,000', '7 hrs'],
     ['Super Long', '₱7,500', '7 hrs'],
   ],
-  'Deep Treatment': [
+  'Highlights w/ Toner': [
+    ['Roots Regrowth', '₱2,500', '4 hrs'],
+    ['Short', '₱3,000', '4 hrs'],
+    ['Medium', '₱3,500', '5 hrs'],
+    ['Long', '₱4,000', '5 hrs'],
+    ['Extra Long', '₱5,000', '6 hrs'],
+    ['Super Long', '₱6,000', '6 hrs'],
+  ],
+  'Highlights, Toner w/ Deep Treatment': [
+    ['Roots Regrowth', '₱3,500', '5 hrs'],
+    ['Short', '₱4,000', '6 hrs'],
+    ['Medium', '₱5,000', '7 hrs'],
+    ['Long', '₱6,000', '7 hrs'],
+    ['Extra Long', '₱7,000', '7 hrs'],
+    ['Super Long', '₱8,000', '7 hrs'],
+  ],
+  'Hot Oil Treatment': [
+    ['Roots Regrowth', '₱500', '2 hrs'],
+    ['Short', '₱1,000', '2 hrs'],
+    ['Medium', '₱1,500', '2 hrs'],
+    ['Long', '₱2,000', '3 hrs'],
+    ['Extra Long', '₱2,300', '3 hrs'],
+    ['Super Long', '₱2,500', '3 hrs'],
+  ],
+  'Hair Mask Treatment': [
+    ['Roots Regrowth', '₱1,500', '2 hrs'],
+    ['Short', '₱2,000', '2 hrs'],
+    ['Medium', '₱2,500', '2 hrs'],
+    ['Long', '₱3,000', '3 hrs'],
+    ['Extra Long', '₱3,500', '3 hrs'],
+    ['Super Long', '₱4,000', '3 hrs'],
+  ],
+  'Brazilian / Botox / Keratin': [
     ['Roots Regrowth', '₱1,500', '3 hrs'],
     ['Short', '₱2,000', '3 hrs'],
     ['Medium', '₱2,500', '3 hrs'],
-    ['Long', '₱3,000', '6 hrs'],
-    ['Extra Long', '₱3,500', '6 hrs'],
-    ['Super Long', '₱4,000', '6 hrs'],
-  ],
-  'Hair Rebonding': [
-    ['Roots Regrowth (1–3 inches)', '₱2,500', '4 hrs'],
-    ['Short', '₱2,800', '4 hrs'],
-    ['Medium', '₱3,100', '4 hrs'],
-    ['Long', '₱3,500', '4 hrs'],
-    ['Extra Long', '₱4,000', '4 hrs'],
-    ['Super Long', '₱5,000', '4 hrs'],
-  ],
-  'Hair Perming': [
-    ['Roots Regrowth', '₱2,000', '4 hrs'],
-    ['Short', '₱2,500', '4 hrs'],
-    ['Medium', '₱3,000', '4 hrs'],
-    ['Long', '₱3,500', '4 hrs'],
-    ['Extra Long', '₱4,000', '4 hrs'],
-    ['Super Long', '₱5,000', '4 hrs'],
-  ],
-  'Rebond + Color + Keratin': [
-    ['Roots Regrowth', '₱3,000', '4 hrs'],
-    ['Short', '₱3,500', '4 hrs'],
-    ['Medium', '₱4,000', '6 hrs'],
-    ['Long', '₱4,500', '7 hrs'],
-    ['Extra Long', '₱5,000', '7 hrs'],
-    ['Super Long', '₱6,000', '7 hrs'],
-  ],
-  'Hot Oil Treatment': [
-    ['Regular', '₱500', '3 hrs'], ['Small', '₱1,000', '3 hrs'], ['Medium', '₱1,500', '3 hrs'],
-    ['Large', '₱2,000', '3 hrs'], ['Extra Large', '₱2,300', '6 hrs'], ['Extra Extra', '₱2,500', '6 hrs'], ['Super Long', '₱2,500', '6 hrs'],
-  ],
-  'Hair Mask Treatment': [
-    ['Regular', '₱1,500', '3 hrs'], ['Small', '₱1,600', '3 hrs'], ['Medium', '₱2,000', '3 hrs'],
-    ['Large', '₱2,500', '3 hrs'], ['Extra Large', '₱3,000', '6 hrs'], ['Extra Extra', '₱3,500', '6 hrs'], ['Super Long', '₱3,500', '6 hrs'],
-  ],
-  'Keratin Treatment': [
-    ['Regular', '₱1,500', '3 hrs'], ['Small', '₱2,000', '3 hrs'], ['Medium', '₱2,500', '3 hrs'],
-    ['Large', '₱3,000', '3 hrs'], ['Extra Large', '₱3,500', '6 hrs'], ['Extra Extra', '₱3,500', '6 hrs'], ['Super Long', '₱3,500', '6 hrs'],
-  ],
-  'Brazilian Botox Treatment': [
-    ['Regular', '₱1,500', '3 hrs'], ['Small', '₱2,000', '3 hrs'], ['Medium', '₱2,500', '3 hrs'],
-    ['Large', '₱3,000', '3 hrs'], ['Extra Large', '₱3,500', '6 hrs'], ['Extra Extra', '₱3,500', '6 hrs'], ['Super Long', '₱3,500', '6 hrs'],
+    ['Long', '₱3,000', '4 hrs'],
+    ['Extra Long', '₱3,500', '5 hrs'],
+    ['Super Long', '₱4,000', '5 hrs'],
   ],
   'Collagen Treatment': [
-    ['Regular', '₱3,500', '3 hrs'], ['Small', '₱4,000', '3 hrs'], ['Medium', '₱5,000', '3 hrs'],
-    ['Large', '₱5,500', '3 hrs'], ['Extra Large', '₱6,000', '6 hrs'], ['Extra Extra', '₱6,000', '6 hrs'], ['Super Long', '₱6,000', '6 hrs'],
-  ],
-  'Hair Straightening': [
-    ['Roots Regrowth', '₱5,991', '4 hrs'], ['Short', '₱5,991', '4 hrs'],
-    ['Medium', '₱5,991', '5 hrs'], ['Long', '₱5,991', '7 hrs'],
-    ['Extra Long', '₱5,991', '7 hrs'], ['Super Long', '₱5,991', '7 hrs'],
-  ],
-  'Brazilian Hair Treatment': [
-    ['Roots Regrowth', '₱5,991', '3 hrs'], ['Short', '₱5,991', '3 hrs'],
-    ['Medium', '₱5,991', '3 hrs'], ['Long', '₱5,991', '6 hrs'],
-    ['Extra Long', '₱5,991', '6 hrs'], ['Super Long', '₱5,991', '6 hrs'],
+    ['Roots Regrowth', '₱3,500', '3 hrs'],
+    ['Short', '₱4,000', '3 hrs'],
+    ['Medium', '₱5,000', '4 hrs'],
+    ['Long', '₱5,500', '5 hrs'],
+    ['Extra Long', '₱6,000', '6 hrs'],
+    ['Super Long', '₱7,000', '6 hrs'],
   ],
 };
 
@@ -175,30 +161,26 @@ const serviceCategories = [
     pricing: haircutPricing,
   },
   {
+    title: 'Haircut Promos',
+    groups: [],
+    promos: [
+      { name: 'Haircut promo', details: 'For 10 people', price: '₱3,000' },
+      { name: 'Event haircut promo', details: 'For 20–30 people', price: '₱5,000' },
+    ],
+  },
+  {
     title: 'Toupee Haircut & Hairstyling',
     groups: [{ heading: 'Services', services: ['Haircut and Hairstyling for Toupee Hair', 'Hair Blending'] }],
-    pricing: null,
   },
   {
     title: 'Hair Coloring',
-    groups: [{ heading: 'Services', services: ['Basic Hair Color', 'Fashion Color', 'Special Hair Color', 'Hair Color Correction'] }],
-    pricing: null,
+    groups: [{ heading: 'Services', services: ['Basic Hair Color', 'Fashion Hair Color w/Treatment', 'Highlights w/ Toner', 'Highlights, Toner w/ Deep Treatment', 'Hair Color Correction'] }],
   },
   {
     title: 'Hair Treatments',
-    groups: [{ heading: 'Services', services: ['Deep Treatment', 'Hot Oil Treatment', 'Hair Mask Treatment', 'Keratin Treatment', 'Brazilian Botox Treatment', 'Collagen Treatment', 'Brazilian Hair Treatment'] }],
+    groups: [{ heading: 'Services', services: ['Hot Oil Treatment', 'Hair Mask Treatment', 'Brazilian / Botox / Keratin', 'Collagen Treatment'] }],
     pricing: null,
   },
-  { title: 'Hair Straightening', groups: [{ heading: 'Services', services: ['Hair Straightening'] }], pricing: null },
-  { title: 'Hair Rebonding', groups: [{ heading: 'Services', services: ['Hair Rebonding'] }], pricing: null },
-  { title: 'Hair Perming', groups: [{ heading: 'Services', services: ['Hair Perming'] }], pricing: null },
-  { title: 'Rebond Promo Package', groups: [{ heading: 'Services', services: ['Rebond + Color + Keratin'] }], pricing: null },
-  {
-    title: 'Massage Services',
-    groups: [{ heading: 'Services', services: ['Full Body Massage', 'Swedish Massage', 'Back Massage', 'Hand and Foot Massage', 'Hand and Foot Reflexology'] }],
-    pricing: null,
-  },
-  { title: 'Modern Ventosa', groups: [{ heading: 'Services', services: ['Modern Ventosa'] }], pricing: null },
 ];
 
 function PriceTable({ rows }) {
@@ -219,18 +201,14 @@ function PriceTable({ rows }) {
 function renderServiceInfo(name) {
   if (name === 'Hair Color Correction') {
     return <div className="service-price-detail">
-      <span>₱5,991</span>
+      <span>₱2,500–₱7,000</span>
       <small>Price depends on hair length and complexity. Consultation may be required for complicated corrections.</small>
-      <small className="service-duration">Duration: up to 7 hrs</small>
+      <small className="service-duration">Duration: 7 hrs</small>
     </div>;
   }
 
   if (priceTables[name]) {
     return <div className="service-table-block"><PriceTable rows={priceTables[name]} /></div>;
-  }
-
-  if (name === 'Haircut rate') {
-    return null;
   }
 
   if (haircutServiceNames.has(name)) {
@@ -240,17 +218,10 @@ function renderServiceInfo(name) {
   const serviceDetails = {
     'Haircut and Hairstyling for Toupee Hair': ['₱1,500', '1 hr'],
     'Hair Blending': ['₱1,000', '1 hr'],
-    'Special Hair Color': ['₱5,991', '6 hrs'],
-    'Full Body Massage': ['₱1,500', '1 hr'],
-    'Modern Ventosa': ['₱1,500', '1 hr'],
-    'Swedish Massage': ['₱1,500', '1 hr'],
-    'Back Massage': ['₱5,991', '1 hr'],
-    'Hand and Foot Massage': ['₱5,991', '1 hr'],
-    'Hand and Foot Reflexology': ['₱5,991', '1 hr'],
   };
   if (serviceDetails[name]) {
     const [price, duration] = serviceDetails[name];
-    return <span className={`service-price ${price.includes('confirmed') ? 'is-muted' : ''}`}>{price} <small>· {duration}</small></span>;
+    return <span className="service-price">{price} <small>· {duration}</small></span>;
   }
 
   return <span className="service-price is-muted">Price to be confirmed</span>;
@@ -326,7 +297,7 @@ function Services() {
             <button type="button" className="service-category-header" onClick={() => toggleCategory(category.title)} aria-expanded={isOpen}>
               <span className="category-heading">
                 <h3>{category.title}</h3>
-                <small>{category.groups.reduce((total, group) => total + group.services.length, 0)} services</small>
+                <small>{category.groups.reduce((total, group) => total + group.services.length, 0) + (category.promos?.length ?? 0)} services</small>
               </span>
               <span className="accordion-icon" aria-hidden="true">+</span>
             </button>
@@ -345,6 +316,25 @@ function Services() {
                     </ul>
                   </div>
                 ))}
+                {category.promos && (
+                  <div className="category-group">
+                    <h4>Haircut promos</h4>
+                    <ul className="haircut-promo-list">
+                      {category.promos.map((promo) => (
+                        <li className="haircut-promo" key={promo.name}>
+                          <div className="haircut-promo-info">
+                            <span>{promo.name}</span>
+                            <small>{promo.details}</small>
+                          </div>
+                          <div className="haircut-promo-action">
+                            <strong>{promo.price}</strong>
+                            <a className="button button-gold" href={MSG} target="_blank" rel="noreferrer">Message for booking <Arrow diagonal /></a>
+                          </div>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
                 {category.title === 'Haircuts' && (
                   <div className="category-group">
                     <h4>Haircut pricing</h4>
