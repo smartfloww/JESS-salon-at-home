@@ -6,9 +6,9 @@ const FB = 'https://www.facebook.com/profile.php?id=61580949253081';
 const MSG = 'https://m.me/61580949253081';
 const PHONE = 'tel:+639977491555';
 const localImages = import.meta.glob('../imgs/{balayage-color,defined-curls,hair-inspiration,hero-hair,home-service,mens-haircut,sleek-straight,stylist-at-work}.png', { eager: true, query: '?url', import: 'default' });
-const workImages = import.meta.glob('../imgs/work/*.png', { eager: true, query: '?url', import: 'default' });
+const workImages = import.meta.glob('../imgs/work/*.{png,jpg}', { eager: true, query: '?url', import: 'default' });
 const img = (name) => localImages[`../imgs/${name}.png`];
-const workImg = (name) => workImages[`../imgs/work/${name}.png`];
+const workImg = (name) => workImages[`../imgs/work/${name}.png`] || workImages[`../imgs/work/${name}.jpg`];
 const logo = new URL('../imgs/logo.jpeg', import.meta.url).href;
 const gcashQrImage = new URL('../imgs/gcash-qr.png', import.meta.url).href;
 
@@ -234,7 +234,24 @@ const workItems = [
   { file: 'work-4', label: 'Thoughtful care at home', kind: 'Senior haircut' },
   { file: 'work-5', label: 'Soft golden dimension', kind: 'Color and treatment' },
   { file: 'work-6', label: 'Clean lines, confident finish', kind: 'Men’s haircut' },
-  { file: 'work-7', label: 'Long, glossy finish', kind: 'Hair rebonding' },
+  { file: '1', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '2', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '3', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '4', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '5', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '6', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '7', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '8', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '9', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '10', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '11', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '12', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '13', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '14', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '15', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '16', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '17', label: 'Beautifully finished', kind: 'Salon work' },
+  { file: '18', label: 'Beautifully finished', kind: 'Salon work' },
 ];
 
 function Home() {
