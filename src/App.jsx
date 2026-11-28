@@ -414,7 +414,7 @@ function Services() {
   }, [openCategory]);
 
   return <main className="page-main"><PageIntro eyebrow="A MENU OF POSSIBILITIES" title={<>Services, <em>made personal.</em></>} text="From a fresh cut to a change in color or texture, tell us what you’re considering. We’ll help you inquire about the right service for your hair." />
-    <section className="services-menu section-shell"><div className="menu-aside"><span className="eyebrow">THE JESS MENU</span><p>Select a category below to explore the full list of services and pricing information.</p></div>
+    <section className="services-menu section-shell"><div className="menu-aside"><span className="eyebrow">THE JESS MENU</span><p>Select a category below to explore the full list of services and pricing information.</p><aside className="service-pricing-note" aria-label="Hair thickness pricing notice"><strong>Pricing note</strong><p>Additional charges may apply for unusually thick or dense hair. Final pricing is confirmed after we assess your hair, especially for rebonding, hair coloring, and treatments.</p></aside></div>
       <div className="service-list">
         {serviceCategories.map((category) => {
           const isOpen = openCategory === category.title;
