@@ -92,3 +92,11 @@
 .haircut-promo-action strong{font-size:13px;white-space:nowrap}
 .haircut-promo-action .button{min-height:42px;padding:0 15px;font-size:9px}
 @media(max-width:650px){.haircut-promo{align-items:flex-start;flex-direction:column;gap:12px}.haircut-promo-action{width:100%;justify-content:space-between;gap:10px}.haircut-promo-action .button{min-height:40px;padding:0 12px;font-size:8px}}
+.service-item-row:has(.service-massage-detail){display:block}
+.service-item-row:has(.service-massage-detail)>span:first-child{display:block;max-width:none;font-size:15px;font-weight:600;margin-bottom:8px}
+.service-massage-detail{display:flex;flex-direction:column;align-items:flex-start;gap:7px;color:#685e57;font-size:11px;line-height:1.55}
+.service-massage-detail strong{font-size:12px;color:#1d1b19}
+.service-massage-detail ul{margin:0;padding-left:17px;display:grid;gap:4px}
+.service-massage-detail small{font-size:10px;color:#685e57}
+.service-category-note{margin:0 24px 23px;padding:12px 14px;border-left:2px solid var(--gold);background:#eee6db;color:#62574b;font-size:11px;line-height:1.6}
+@media(max-width:650px){.service-category-note{margin:0 16px 18px;font-size:10px}}

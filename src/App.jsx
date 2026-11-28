@@ -145,6 +145,81 @@ const priceTables = {
     ['Extra Long', '₱6,000', '6 hrs'],
     ['Super Long', '₱7,000', '6 hrs'],
   ],
+  'Rebond (Absolute Permanent Straightening)': [
+    ['Root Regrowth', '₱2,500', '4 hrs'],
+    ['Short Hair', '₱2,800', '4 hrs'],
+    ['Medium Hair', '₱3,100', '4 hrs'],
+    ['Long Hair', '₱3,500', '5 hrs'],
+    ['Extra Long Hair', '₱4,000', '6 hrs'],
+    ['Super Long Hair', '₱5,000', '6 hrs'],
+  ],
+  'Rebond with Brazilian Treatment': [
+    ['Root Regrowth', '₱3,500', '4 hrs'],
+    ['Short Hair', '₱3,800', '4 hrs'],
+    ['Medium Hair', '₱4,100', '5 hrs'],
+    ['Long Hair', '₱4,500', '6 hrs'],
+    ['Extra Long Hair', '₱5,000', '7 hrs'],
+    ['Super Long Hair', '₱6,000', '7 hrs'],
+  ],
+  'Rebond + Hair Color + Brazilian Treatment': [
+    ['Root Regrowth', '₱5,000', '6 hrs'],
+    ['Short Hair', '₱5,800', '7 hrs'],
+    ['Medium Hair', '₱6,600', '7 hrs'],
+    ['Long Hair', '₱7,500', '7 hrs'],
+    ['Extra Long Hair', '₱8,500', '7 hrs'],
+    ['Super Long Hair', '₱10,000', '7 hrs'],
+  ],
+  'Rebond for Kinky Hair with Brazilian Treatment': [
+    ['Root Regrowth', '₱5,000', '5 hrs'],
+    ['Short Hair', '₱6,000', '6 hrs'],
+    ['Medium Hair', '₱7,000', '7 hrs'],
+    ['Long Hair', '₱8,000', '10 hrs'],
+    ['Extra Long Hair', '₱9,000', '10 hrs'],
+    ['Super Long Hair', '₱10,000', '10 hrs'],
+  ],
+  'Semi-Rebond (Volume Rebond)': [
+    ['Root Regrowth', '₱1,500', '3 hrs'],
+    ['Short Hair', '₱2,000', '3 hrs'],
+    ['Medium Hair', '₱2,500', '3 hrs'],
+    ['Long Hair', '₱3,500', '4 hrs'],
+    ['Extra Long Hair', '₱4,000', '4 hrs'],
+    ['Super Long Hair', '₱4,500', '4 hrs'],
+  ],
+  'Semi-Rebond + Deep Treatment': [
+    ['Root Regrowth', '₱2,500', '4 hrs'],
+    ['Short Hair', '₱3,000', '4 hrs'],
+    ['Medium Hair', '₱3,500', '4 hrs'],
+    ['Long Hair', '₱4,500', '5 hrs'],
+    ['Extra Long Hair', '₱5,000', '5 hrs'],
+    ['Super Long Hair', '₱5,500', '5 hrs'],
+  ],
+  'Semi-Rebond + Hair Color + Brazilian Treatment': [
+    ['Root Regrowth', '₱4,000', '5 hrs'],
+    ['Short Hair', '₱5,000', '5 hrs'],
+    ['Medium Hair', '₱6,000', '6 hrs'],
+    ['Long Hair', '₱7,500', '6 hrs'],
+    ['Extra Long Hair', '₱8,500', '7 hrs'],
+    ['Super Long Hair', '₱9,500', '7 hrs'],
+  ],
+  'Hair Perming': [
+    ['Root Regrowth', '₱2,000', '4 hrs'],
+    ['Short Hair', '₱2,500', '4 hrs'],
+    ['Medium Hair', '₱3,000', '4 hrs'],
+    ['Long Hair', '₱3,500', '4 hrs'],
+    ['Extra Long Hair', '₱4,000', '4 hrs'],
+    ['Super Long Hair', '₱5,000', '4 hrs'],
+  ],
+};
+
+const massageDetails = {
+  'Full Body Massage': [
+    'Swedish Massage or Back Massage — 30 minutes',
+    'Reflexology or Hand and Foot Massage — 20 minutes',
+    'Head Massage — 10 minutes',
+  ],
+  'Modern Ventosa': [
+    'Glass Cupping Therapy combined with Back Massage',
+  ],
 };
 
 const serviceCategories = [
@@ -181,6 +256,30 @@ const serviceCategories = [
     groups: [{ heading: 'Services', services: ['Hot Oil Treatment', 'Hair Mask Treatment', 'Brazilian / Botox / Keratin', 'Collagen Treatment'] }],
     pricing: null,
   },
+  {
+    title: 'Hair Straightening',
+    groups: [{
+      heading: 'Services',
+      services: [
+        'Rebond (Absolute Permanent Straightening)',
+        'Rebond with Brazilian Treatment',
+        'Rebond + Hair Color + Brazilian Treatment',
+        'Rebond for Kinky Hair with Brazilian Treatment',
+        'Semi-Rebond (Volume Rebond)',
+        'Semi-Rebond + Deep Treatment',
+        'Semi-Rebond + Hair Color + Brazilian Treatment',
+      ],
+    }],
+    note: 'Processing time and ironing temperature may vary depending on hair condition, texture, and level of damage.',
+  },
+  {
+    title: 'Hair Perming',
+    groups: [{ heading: 'Services', services: ['Hair Perming'] }],
+  },
+  {
+    title: 'Massage',
+    groups: [{ heading: 'Services', services: ['Full Body Massage', 'Modern Ventosa'] }],
+  },
 ];
 
 function PriceTable({ rows }) {
@@ -209,6 +308,15 @@ function renderServiceInfo(name) {
 
   if (priceTables[name]) {
     return <div className="service-table-block"><PriceTable rows={priceTables[name]} /></div>;
+  }
+
+  if (massageDetails[name]) {
+    return <div className="service-massage-detail">
+      <strong>₱1,500 / hour</strong>
+      <span>Includes:</span>
+      <ul>{massageDetails[name].map((item) => <li key={item}>{item}</li>)}</ul>
+      <small>Total duration: 1 hour</small>
+    </div>;
   }
 
   if (haircutServiceNames.has(name)) {
@@ -362,6 +470,7 @@ function Services() {
                     </ul>
                   </div>
                 )}
+                {category.note && <p className="service-category-note">{category.note}</p>}
               </div>
             </div>
           </article>;
